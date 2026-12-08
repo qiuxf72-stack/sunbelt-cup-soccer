@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunbelt Cup Soccer — 6v6 Tactical Campus League</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand-group">
+        <span class="brand-title">SUNBELT CUP</span>
+        <span id="cup-status" class="status-pill">QUICK MATCH · 6V6 TACTICAL SOCCER</span>
+      </div>
+      <div class="controls-group">
+        <span id="points-badge" class="points-badge">CUP PTS: 140 · TROPHIES: 0</span>
+        <select id="club-select" class="club-select" aria-label="Select Home Club"></select>
+        <button id="btn-quick" class="ctrl-btn primary" type="button">Quick Match</button>
+        <button id="btn-cup" class="ctrl-btn" type="button">Campus Cup</button>
+        <button id="btn-penalties" class="ctrl-btn" type="button">Penalties</button>
+        <button id="btn-restart" class="ctrl-btn" type="button">Restart</button>
+        <button id="btn-mute" class="ctrl-btn" type="button">AUDIO: ON</button>
+      </div>
+    </header>
+    <main class="stage-wrap">
+      <canvas id="pitch-canvas" width="1280" height="720"></canvas>
+      <div id="postmatch-bar" class="postmatch-bar hidden">
+        <button id="btn-next-cup" class="ctrl-btn primary" type="button">Advance Next Cup Round</button>
+        <button id="btn-rematch" class="ctrl-btn" type="button">Play Again</button>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
