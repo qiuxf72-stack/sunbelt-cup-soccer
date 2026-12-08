@@ -1,6 +1,10 @@
 # Sunbelt Cup Soccer
 
-An original offline desktop-browser 6v6 tactical arcade soccer game built with native Canvas 2D, deterministic 60Hz 2.5D ball physics, procedural WebAudio synthesis, and zero external network dependencies.
+[![Make.fun Bounty](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![Rank](https://make.fun/badge/best-soccer-game-20261207-1600/qiuxf72-stack/sunbelt-cup-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![Reward](https://make.fun/badge/best-soccer-game-20261207-1600/qiuxf72-stack/sunbelt-cup-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+
+An original offline desktop-browser 6v6 tactical arcade soccer game built with native Canvas 2D, deterministic 60Hz 2.5D ball physics, procedural WebAudio synthesis, and zero external network dependencies. Entered in [Make the best soccer game](https://make.fun/bounty/best-soccer-game-20261207-1600).
 
 ## Features
 - **Three Playable Modes**: Quick Match (two 45-minute virtual halves), Campus Cup (3-round knockout tournament with 8 original campus clubs and progression rewards), and Penalty Shootout (5-round + sudden death with aim arc, power bar, and goalkeeper prediction).
